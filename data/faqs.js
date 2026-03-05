@@ -1,0 +1,44 @@
+export const faqCategories = [
+    {
+        category: "Child Development",
+        faqs: [
+            { question: "What are the signs of developmental delay in children?", questionKey: "faq.c0.q0.q", answer: "Common signs include delayed speech or language development, difficulty with motor skills (walking, holding objects), limited social interaction, trouble with problem-solving, and not meeting age-appropriate milestones. If you notice any of these signs, early evaluation is recommended.", answerKey: "faq.c0.q0.a" },
+            { question: "When should I seek professional help for my child's development?", questionKey: "faq.c0.q1.q", answer: "You should consult a professional if your child is significantly behind developmental milestones for their age, if you notice regression in skills, or if caregivers or teachers express concerns. As a general rule, trust your parental instincts — if something doesn't feel right, it's better to get an early assessment.", answerKey: "faq.c0.q1.a" },
+            { question: "What is early intervention and why is it important?", questionKey: "faq.c0.q2.q", answer: "Early intervention refers to therapeutic services provided to children (usually under age 3-5) who have developmental delays or disabilities. It's crucial because the young brain is highly plastic and responsive to therapy, meaning early treatment leads to significantly better outcomes.", answerKey: "faq.c0.q2.a" },
+            { question: "How do I know if my child is just a late bloomer or has a real developmental issue?", questionKey: "faq.c0.q3.q", answer: "While some children are indeed late bloomers, persistent delays across multiple areas or significant gaps compared to peers warrant professional assessment. A qualified therapist can distinguish between normal variation and genuine developmental concerns through standardized assessments.", answerKey: "faq.c0.q3.a" },
+            { question: "What developmental milestones should I watch for?", questionKey: "faq.c0.q4.q", answer: "Key milestones include: smiling (2 months), sitting (6 months), first words (12 months), walking (12-15 months), two-word phrases (24 months), and conversational speech (3-4 years). Motor, social, and cognitive milestones are equally important to track.", answerKey: "faq.c0.q4.a" },
+        ],
+    },
+    {
+        category: "Therapies",
+        faqs: [
+            { question: "What types of therapies does Kocoon Junior offer?", questionKey: "faq.c1.q0.q", answer: "We offer Speech Therapy, ABA (Applied Behavior Analysis) Therapy, Occupational Therapy, Special Education, Social Skills Training, and comprehensive child development programs. Each therapy is tailored to the individual child's needs.", answerKey: "faq.c1.q0.a" },
+            { question: "How long does therapy take to show results?", questionKey: "faq.c1.q1.q", answer: "Results vary by child and condition. Most families notice initial improvements within 3-6 months of consistent therapy. Significant progress often occurs within 6-12 months. Our team provides regular progress updates and adjusts plans as needed.", answerKey: "faq.c1.q1.a" },
+            { question: "Can my child receive multiple therapies at the same time?", questionKey: "faq.c1.q2.q", answer: "Yes, many children benefit from a multi-disciplinary approach. For example, a child with autism might receive ABA therapy, speech therapy, and occupational therapy concurrently. Our team coordinates all therapies for a cohesive treatment plan.", answerKey: "faq.c1.q2.a" },
+            { question: "What is the difference between speech therapy and occupational therapy?", questionKey: "faq.c1.q3.q", answer: "Speech therapy focuses on communication — speech clarity, language comprehension, and social communication. Occupational therapy addresses fine motor skills, sensory processing, daily living skills, and physical coordination. Both are often complementary in a child's treatment plan.", answerKey: "faq.c1.q3.a" },
+            { question: "Are your therapists certified?", questionKey: "faq.c1.q4.q", answer: "Absolutely. All our therapists are certified professionals with specialized training in their respective fields. Our team includes certified speech-language pathologists, Board Certified Behavior Analysts (BCBAs), and registered occupational therapists.", answerKey: "faq.c1.q4.a" },
+            { question: "How often should my child attend therapy?", questionKey: "faq.c1.q5.q", answer: "Session frequency depends on your child's needs. Typically, children attend 2-5 sessions per week. Our team recommends the optimal schedule during the initial assessment. Consistency is key to achieving the best results.", answerKey: "faq.c1.q5.a" },
+        ],
+    },
+    {
+        category: "Assessments",
+        faqs: [
+            { question: "What happens during a child development assessment?", questionKey: "faq.c2.q0.q", answer: "Our assessment includes observation of your child, standardized developmental tests, parent interviews, and review of medical/educational history. It covers all developmental domains: speech, motor, cognitive, social-emotional, and adaptive skills. The entire process typically takes 1-2 sessions.", answerKey: "faq.c2.q0.a" },
+            { question: "How long does an assessment take?", questionKey: "faq.c2.q1.q", answer: "A comprehensive assessment typically takes 60-90 minutes per session, often spread across 1-2 sessions. We ensure the child is comfortable and engaged throughout the process for the most accurate results.", answerKey: "faq.c2.q1.a" },
+            { question: "Will I receive a written report after the assessment?", questionKey: "faq.c2.q2.q", answer: "Yes. After the assessment, you'll receive a detailed report including findings, diagnosis (if applicable), recommendations, and a proposed therapy plan. Our team will walk you through the results and answer all your questions.", answerKey: "faq.c2.q2.a" },
+            { question: "Is the assessment covered by insurance?", questionKey: "faq.c2.q3.q", answer: "Coverage varies by insurance provider. We recommend checking with your insurance company about coverage for developmental assessments. Our team can provide the necessary documentation for insurance claims.", answerKey: "faq.c2.q3.a" },
+            { question: "Can I get a second opinion on my child's assessment?", questionKey: "faq.c2.q4.q", answer: "Absolutely. We encourage parents to make informed decisions. If you have an assessment from another center, we can review it and provide our professional opinion. Multiple perspectives can be valuable in understanding your child's needs.", answerKey: "faq.c2.q4.a" },
+        ],
+    },
+    {
+        category: "Consultation Process",
+        faqs: [
+            { question: "How do I book a consultation at Kocoon Junior?", questionKey: "faq.c3.q0.q", answer: "You can book a free consultation by calling +91 7600181034, messaging us on WhatsApp, or filling out the contact form on our website. Our team will schedule a convenient time at your preferred branch (South Bopal, Shela, or Sanand).", answerKey: "faq.c3.q0.a" },
+            { question: "Is the first consultation free?", questionKey: "faq.c3.q1.q", answer: "Yes! We offer a free initial consultation where you can meet our team, discuss your concerns, and learn about our approach. This helps both you and our team determine the best path forward for your child.", answerKey: "faq.c3.q1.a" },
+            { question: "What should I bring to the consultation?", questionKey: "faq.c3.q2.q", answer: "Please bring any previous medical reports, developmental assessments, school reports, and a list of your concerns or questions. If your child takes medication, bring that information too. The more information we have, the better we can help.", answerKey: "faq.c3.q2.a" },
+            { question: "Can both parents attend the consultation?", questionKey: "faq.c3.q3.q", answer: "We strongly encourage both parents to attend when possible. Having both parents involved leads to better understanding and more consistent support for the child at home. Grandparents or primary caregivers are also welcome.", answerKey: "faq.c3.q3.a" },
+            { question: "What are your working hours?", questionKey: "faq.c3.q4.q", answer: "Kocoon Junior operates Monday to Saturday, 9:00 AM to 7:00 PM at all three branches (South Bopal, Shela, and Sanand). We recommend booking appointments in advance to ensure availability at your preferred time.", answerKey: "faq.c3.q4.a" },
+            { question: "Do you offer online/virtual consultations?", questionKey: "faq.c3.q5.q", answer: "Yes, we offer virtual consultation options for initial discussions. However, comprehensive assessments and therapy sessions are typically conducted in-person for the best results. Our team can guide you on the best format for your needs.", answerKey: "faq.c3.q5.a" },
+        ],
+    },
+];

@@ -1,0 +1,134 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-heading: var(--font-outfit);
+    --font-body: var(--font-inter);
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-body), system-ui, sans-serif;
+    color: #2C3E50;
+    background-color: #FAFBFE;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading), system-ui, sans-serif;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  ::selection {
+    background-color: #4A90D9;
+    color: white;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-md border border-white/30 rounded-2xl shadow-glass;
+  }
+
+  .glass-card-solid {
+    @apply bg-white rounded-2xl shadow-card border border-gray-100;
+  }
+
+  .gradient-btn {
+    @apply bg-gradient-primary text-white font-semibold rounded-full px-8 py-3 transition-all duration-300 hover:shadow-lg hover:scale-105 active:scale-95 cursor-pointer;
+  }
+
+  .gradient-btn-secondary {
+    @apply bg-gradient-cta text-dark font-semibold rounded-full px-8 py-3 transition-all duration-300 hover:shadow-lg hover:scale-105 active:scale-95 cursor-pointer;
+  }
+
+  .section-padding {
+    @apply py-16 md:py-20 lg:py-24;
+  }
+
+  .section-padding-sm {
+    @apply py-10 md:py-14 lg:py-16;
+  }
+
+  .page-hero {
+    @apply relative bg-gradient-hero text-white py-20 md:py-28 lg:py-32 overflow-hidden;
+  }
+
+  .nav-link {
+    @apply text-dark-500 hover:text-primary-500 transition-colors duration-200 font-medium text-sm relative;
+  }
+
+  .nav-link-active {
+    @apply text-primary-500 font-semibold;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-primary;
+  }
+
+  .text-gradient-secondary {
+    @apply bg-clip-text text-transparent bg-gradient-secondary;
+  }
+
+  .animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  }
+
+  .animate-on-scroll.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .delay-100 {
+    animation-delay: 0.1s;
+  }
+
+  .delay-200 {
+    animation-delay: 0.2s;
+  }
+
+  .delay-300 {
+    animation-delay: 0.3s;
+  }
+
+  .delay-400 {
+    animation-delay: 0.4s;
+  }
+
+  .delay-500 {
+    animation-delay: 0.5s;
+  }
+}

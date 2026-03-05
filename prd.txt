@@ -1,0 +1,187 @@
+PRODUCT REQUIREMENT DOCUMENT (PRD) Project: Kocoon Junior Website
+Redesign
+
+1.  Project Overview The goal of this project is to replace the existing
+    website of Kocoon Junior with a modern, professional, SEO-optimized,
+    fast-loading website that helps parents easily understand child
+    development services.
+
+The new website should improve: - User experience for parents - SEO
+ranking on Google - Local search ranking for Ahmedabad region - Brand
+credibility and trust - Information clarity for services and child
+development guidance
+
+The website must maintain existing URLs for SEO continuity and
+backlinks.
+
+2.  Reference Websites Current Website: https://www.kocoonjunior.com
+
+Competitor Websites: 1. https://www.butterflylearnings.com (Primary
+reference) 2. https://samvedancdc.com
+
+The new website should be similar or better in design quality compared
+to Butterfly Learnings.
+
+3.  Target Audience Primary Audience:
+
+-   Parents of children with developmental needs
+-   Parents searching for child development support
+-   Parents looking for therapies and assessments
+
+Location Target: - Ahmedabad - Sanand - South Bopal - Shela
+
+The website should support local SEO targeting these locations.
+
+4.  Website Goals
+
+5.  Rank high on Google Search
+
+6.  Rank high in Google Business Profile (GBP)
+
+7.  Provide helpful information to parents
+
+8.  Increase inquiries and consultations
+
+9.  Build trust in the child development domain
+
+10. Improve website performance and speed
+
+11. Core Website Pages The new website must include the same core pages
+    as the existing website. URLs must remain unchanged.
+
+Required pages:
+
+Home Introduction to Kocoon Junior Services overview Why choose us
+Parent resources Call to action
+
+About Us About the organization Mission and vision Team expertise
+Experience in child development
+
+Services All services currently listed on the website including: - Child
+Development Assessment - Occupational Therapy - Speech Therapy -
+Behavioral Therapy - Special Education - Parent Counseling
+
+Each service should have: - Detailed explanation - Benefits - FAQs -
+Call to action
+
+FAQ Common questions parents ask regarding: - Child development -
+Therapies - Assessments - Consultation process
+
+Branches Branches information including: - Ahmedabad - Sanand - South
+Bopal - Shela
+
+Include: - Address - Contact - Google map integration
+
+6.  SEO Requirements The website must be fully SEO optimized.
+
+SEO Deliverables: - Keyword research - SEO optimized content - Technical
+SEO - On-page SEO - Local SEO
+
+Example Keyword Targets: Primary keywords: - Child Development Center
+Ahmedabad - Child Development Therapy Ahmedabad - Occupational Therapy
+for Kids Ahmedabad - Speech Therapy for Kids Ahmedabad - Child
+Development Assessment Ahmedabad - Pediatric Therapy Ahmedabad - Child
+Therapy Sanand - Child Development Center South Bopal - Child Therapy
+Shela
+
+Long-tail keywords: - child development therapy for kids - speech
+therapy for children - developmental delay treatment - autism therapy
+for kids - occupational therapy for children
+
+SEO implementation must include: - meta titles - meta descriptions - alt
+tags - schema markup - sitemap - robots.txt
+
+The website should generate excellent SEO scores on SEMrush or similar
+platforms.
+
+7.  Content Requirements Content must be written by an experienced Child
+    Development content writer (10+ years experience).
+
+Content goals: - Parent-friendly language - Educational -
+Trust-building - SEO optimized - Clear explanations
+
+Content should include: - Parent guides - Child development
+information - Therapy explanations - FAQs
+
+8.  Design Requirements A professional designer with 10+ years of
+    experience in child development domain websites should design the
+    UI.
+
+Design goals: - Modern - Friendly for parents - Professional medical
+feel - Clean layout - Easy navigation
+
+Design style inspiration: Butterfly Learnings website.
+
+Design principles: - Soft colors - Kid-friendly visuals - Professional
+typography - Clear CTAs - Informational sections
+
+9.  Technical Requirements The developer can choose the best technology.
+
+Possible options: - Static HTML + CSS + JS (recommended for speed) -
+NodeJS - NextJS - Lightweight CMS
+
+Key requirement: The website must work when uploaded to cPanel hosting.
+
+Deliverables must include: - All website files - Folder structure -
+Documentation for deployment
+
+10. Performance Requirements Website must be optimized for speed.
+
+Target metrics: Google PageSpeed score: - Mobile: 90+ - Desktop: 95+
+
+Optimization: - Image compression - Lazy loading - CDN ready - Optimized
+CSS and JS
+
+11. Security Requirements Basic security implementation:
+
+-   HTTPS compatible
+-   Spam protection for forms
+-   Secure form validation
+-   Basic bot protection
+
+12. Chatbot Integration Website must include chatbot support.
+
+Features: - Answer common parent questions - Help parents book
+consultation - Provide information about therapies
+
+Possible options: - AI chatbot - WhatsApp chat integration
+
+13. Language Support Website must support two languages:
+
+-   English
+-   Hindi
+
+Users should be able to switch language easily.
+
+14. Mobile Responsiveness Website must be fully responsive.
+
+Devices supported: - Mobile - Tablet - Desktop
+
+Mobile experience must be optimized because most parents search from
+mobile.
+
+15. Deliverables The developer / agent must deliver:
+
+-   Complete website files
+-   Organized folder structure
+-   SEO implementation
+-   Responsive design
+-   Chatbot integration
+-   English + Hindi language support
+-   Deployment-ready files for cPanel
+
+16. Success Metrics The project will be considered successful if:
+
+-   Website loads in under 2 seconds
+-   SEO score is high in SEMrush
+-   Website ranks for local keywords
+-   Parents can easily navigate information
+-   Mobile performance is excellent
+
+17. Future Enhancements (Optional) Possible future additions:
+
+-   Parent blog
+-   Online consultation booking
+-   Child development resources
+-   Therapy progress tracking
+-   Parent education articles

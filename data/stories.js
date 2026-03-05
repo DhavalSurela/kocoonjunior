@@ -1,0 +1,80 @@
+export const successStories = [
+    {
+        name: "A. Patel",
+        nameKey: "story.0.name",
+        age: "4 Years",
+        ageKey: "story.0.age",
+        challenge: "Speech Delay & Social Anxiety",
+        challengeKey: "story.0.challenge",
+        duration: "8 Months",
+        durationKey: "story.0.duration",
+        story: "When A. first came to us, he was non-verbal and avoided eye contact. Through a combination of intensive speech therapy and social skills training, he is now speaking in full sentences and actively participating in his preschool class. His parents describe the change as 'nothing short of a miracle.'",
+        storyKey: "story.0.desc",
+        image: "👦"
+    },
+    {
+        name: "M. Shah",
+        nameKey: "story.1.name",
+        age: "6 Years",
+        ageKey: "story.1.age",
+        challenge: "ADHD & Hyperactivity",
+        challengeKey: "story.1.challenge",
+        duration: "1 Year",
+        durationKey: "story.1.duration",
+        story: "M. struggled significantly with sitting still in class and completing assignments. After a year of specialized occupational therapy and behavioral support from our team, his focus has improved dramatically. He can now independently complete tasks and his teachers have noted a massive improvement in classroom behavior.",
+        storyKey: "story.1.desc",
+        image: "👧🏽"
+    },
+    {
+        name: "R. Desai",
+        nameKey: "story.2.name",
+        age: "3 Years",
+        ageKey: "story.2.age",
+        challenge: "Autism Spectrum (Early Signs)",
+        challengeKey: "story.2.challenge",
+        duration: "1.5 Years",
+        durationKey: "story.2.duration",
+        story: "Diagnosed early with signs of autism, R's parents sought immediate help. Our early intervention ABA program helped him develop crucial communication and play skills. He now initiates play with his siblings and has successfully transitioned to a mainstream kindergarten with minimal support.",
+        storyKey: "story.2.desc",
+        image: "👦🏻"
+    },
+    {
+        name: "K. Mehta",
+        nameKey: "story.3.name",
+        age: "7 Years",
+        ageKey: "story.3.age",
+        challenge: "Fine Motor & Dysgraphia",
+        challengeKey: "story.3.challenge",
+        duration: "6 Months",
+        durationKey: "story.3.duration",
+        story: "Writing was a painful chore for K., leading to extreme frustration at school. Our occupational therapists worked on hand strengthening, grip correction, and visual-motor integration. Today, K. writes beautifully without fatigue and has regained his confidence in academics.",
+        storyKey: "story.3.desc",
+        image: "🧒🏽"
+    },
+    {
+        name: "S. Joshi",
+        nameKey: "story.4.name",
+        age: "5 Years",
+        ageKey: "story.4.age",
+        challenge: "Sensory Processing Disorder",
+        challengeKey: "story.4.challenge",
+        duration: "10 Months",
+        durationKey: "story.4.duration",
+        story: "Loud noises and certain textures caused severe meltdowns for S. Through a carefully designed sensory diet and occupational therapy, S. has learned self-regulation techniques. The family recently enjoyed their first stress-free vacation, a milestone they previously thought impossible.",
+        storyKey: "story.4.desc",
+        image: "👧🏻"
+    },
+    {
+        name: "V. Dave",
+        nameKey: "story.5.name",
+        age: "8 Years",
+        ageKey: "story.5.age",
+        challenge: "Stammering & Low Self-Esteem",
+        challengeKey: "story.5.challenge",
+        duration: "1 Year",
+        durationKey: "story.5.duration",
+        story: "V. was deeply self-conscious about his stammering, often refusing to speak in class. Our speech pathologists worked not just on fluency techniques, but also on building his confidence. He recently participated in his school's annual drama presentation!.",
+        storyKey: "story.5.desc",
+        image: "👦"
+    }
+];
